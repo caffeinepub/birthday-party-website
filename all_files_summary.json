@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Main Motoko actor that exposes admin-gated endpoints for generating invite codes, viewing RSVPs, and viewing invite codes, plus a public RSVP submission endpoint, using AccessControl and InviteLinksModule.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (landing page redesign, design system overhaul, layout header/footer redesign) to their source files, components, test IDs, and confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, serving as a human-readable index of the frontend codebase.",
+  "frontend/index.css": "Base Tailwind CSS entry point defining OKLCH CSS custom properties for light and dark color themes used by shadcn-ui components.",
+  "frontend/index.html": "HTML shell with the page title set to 'Tanay Trivedi's Birthday Party' and a root div that mounts the React app via main.tsx.",
+  "frontend/src/App.tsx": "Root React component that renders AdminDashboard for authenticated admins or LandingPage for all other users, wrapped in the shared Layout.",
+  "frontend/src/components/AdminDashboard.tsx": "Admin dashboard displaying RSVP stat cards, a guest list table with attending badges, and an invite code management panel with copy-link functionality.",
+  "frontend/src/components/GuestRSVP.tsx": "RSVP form component with name, invite code, and attendance inputs that shows an animated confirmation state on successful submission.",
+  "frontend/src/components/Layout.tsx": "Shared page shell with a dark header featuring a shimmer accent line and gold gradient brand title, floating particle background, and a complementary footer.",
+  "frontend/src/components/LoginButton.tsx": "Renders a login/logout button using Internet Identity authentication, showing different states (signing in, authenticated, unauthenticated) with appropriate icons and styles.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches a backend actor instance using React Query, supporting both anonymous and authenticated (Internet Identity) access with admin token initialization.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and hook, managing AuthClient creation, login/logout flows, and persisting identity state across page reloads.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for backend interactions including checking admin status, fetching RSVPs and invite codes, generating invite codes, and submitting RSVPs.",
+  "frontend/src/index.css": "Global stylesheet defining CSS custom properties for a party-themed design system (gold, midnight, rose, violet palette) with light/dark mode tokens, Tailwind imports, and reusable component classes.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/pages/LandingPage.tsx": "Landing page component featuring a hero section with animated decorative elements, event feature cards (minigames, food, fun), and an embedded guest RSVP form.",
+  "frontend/src/utils/urlParams.ts": "Utility module for reading, persisting, and cleaning URL parameters from both query strings and hash-based routes, with sessionStorage fallback for sensitive values like admin tokens.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for the frontend, extending the theme with custom fonts, OKLCH-based color tokens (including party palette), border radii, box shadows, and keyframe animations, with plugins for typography, container queries, and animate.",
+  "project_state.json": "Project state metadata describing Tanay Trivedi's birthday party website, including feature list, architectural notes, image requirements, and versioning for a polished RSVP/landing page with admin guest list view."
+}

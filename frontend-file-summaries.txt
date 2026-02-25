@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Root app component that checks admin status and conditionally renders AdminDashboard for authenticated admins or LandingPage for guests, wrapped in the shared Layout.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations: isAdmin check, RSVP submission, fetching all RSVPs, fetching/generating invite codes.",
+  "frontend/src/components/Layout.tsx": "Shared layout shell with a dark midnight header featuring a rainbow gradient top accent line, gold gradient brand title, floating particle background, and a matching dark footer with caffeine.ai attribution.",
+  "frontend/src/components/LoginButton.tsx": "Compact authentication button with gold gradient styling for login and subtle glass styling for logout, using Internet Identity with React Query cache clearing on logout.",
+  "frontend/src/pages/LandingPage.tsx": "Full-screen hero section with hero background image, gold gradient headline, date/time pills, and CTA; followed by event details cards, banner accent image divider, dark activities section, and RSVP section with birthday cake icon.",
+  "frontend/src/components/GuestRSVP.tsx": "Premium invitation-style RSVP form with a dark gradient card header, styled inputs, gold gradient submit button, and an animated celebratory confirmation state with floating emoji.",
+  "frontend/src/components/AdminDashboard.tsx": "Modern admin dashboard with stat cards (total/attending/not-attending), a clean guest list table with custom attending/not-attending badges, and an invite code management section with copy-link functionality — all using the new design system.",
+  "frontend/src/index.css": "Complete global stylesheet with a premium midnight/gold/rose/violet OKLCH color system, Playfair Display + Plus Jakarta Sans fonts, glass card and gradient button component classes, particle float animations, shimmer effects, fade-up/scale-in keyframes, and full dark-mode token support.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Playfair Display display font and Plus Jakarta Sans body font, full party color palette (gold, rose, violet, midnight, cream), custom box-shadow utilities (gold glow, violet glow, card hover), and animation keyframes for float, pulse-glow, fade-up, and scale-in.",
+  "frontend/index.html": "HTML entry point with browser tab title updated to \"Tanay Trivedi's Birthday Party\"."
+}

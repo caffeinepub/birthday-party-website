@@ -1,0 +1,115 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Full Redesign — Polished & Modern Birthday Party Site",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Redesign the landing page with a polished, modern layout including a full-screen hero section, bold typography, animated transitions, and clear visual hierarchy while retaining all event details and RSVP form",
+      "acceptanceCriteria": [
+        "Hero section fills the viewport with an impactful, festive background treatment",
+        "Event details (date, start time, end time, activities) are clearly and beautifully displayed",
+        "'Tanay Trivedi's Birthday Party' headline is large, bold, and immediately visible",
+        "RSVP form is embedded on the page with a refined, card-style layout",
+        "Page feels distinctly more polished and modern compared to the previous version"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Rebuild LandingPage.tsx with a full-screen hero section featuring the generated hero background image (frontend/public/assets/generated/hero-bg.dim_1920x1080.png), large bold 'Tanay Trivedi's Birthday Party' headline, animated section transitions, and a visually elevated layout. Retain all event details (Saturday March 7th, 6:30 PM – 9:30 PM, minigames, fun games, food) and embed the GuestRSVP form component in a polished card. Use the decorative banner accent image (frontend/public/assets/generated/party-banner-accent.dim_1200x200.png) as a section divider. Apply gradient overlays, floating confetti animations, and smooth scroll effects for a premium feel."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Overhaul the global design system with a fresh, upscale party aesthetic including a rich color palette, premium fonts, glowing button styles, subtle animations, and polished card styles applied consistently across all pages",
+      "acceptanceCriteria": [
+        "Color palette uses a rich, premium-feeling combination with strong contrast",
+        "Heading font is bold and expressive; body font is clean and readable",
+        "Buttons have gradient or glow styling with hover animations",
+        "Decorative elements (confetti, sparkles, or floating shapes) are present without cluttering content",
+        "All pages (landing, admin dashboard) consistently use the new design system"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Overhaul the global stylesheet with a premium party aesthetic: introduce a rich color palette (deep midnight navy or black base with vibrant gold, electric coral, and bright accents using OKLCH), import premium custom fonts (e.g., a display font for headings like 'Righteous' or 'Poppins ExtraBold', and a clean sans-serif like 'Inter' for body), define gradient and glow button styles with hover animations, add keyframes for floating confetti and shimmer effects, and create polished card/container utility classes with smooth shadows and rounded corners. Ensure consistent dark-mode support."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update Tailwind configuration to reflect the new design system: extend the theme with the new color palette (midnight navy, gold, coral, bright accents), register the new custom fonts (display and body), add custom box-shadow utilities for glowing effects, define animation keyframes for pulse, float, and shimmer effects, and configure borderRadius for modern rounded corners."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Redesign the Layout.tsx header and footer to match the elevated aesthetic with a refined logo/title treatment, animated background, and polished navigation",
+      "acceptanceCriteria": [
+        "Header uses the new color palette with polished branding for 'Tanay Trivedi's Birthday Party'",
+        "Header layout is clean, well-spaced, and visually impressive",
+        "Footer is styled consistently with the rest of the site",
+        "Login/logout button in the header is styled to match the new design"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Redesign Layout.tsx header with the new color palette, a refined logo/title treatment for 'Tanay Trivedi's Birthday Party', subtle animated background (gradient or shimmer), and clean spacing. Ensure the LoginButton component is styled to match the new design system. Update the footer to complement the overall theme with consistent typography and spacing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Redesign the AdminDashboard.tsx with a modern dashboard aesthetic including styled stat cards, clean guest list table with status badges, and polished invite code management UI",
+      "acceptanceCriteria": [
+        "RSVP statistics are displayed as visually distinct stat cards with icons or accent colors",
+        "Guest list table is clean, readable, and includes styled attending/not-attending status badges",
+        "Invite code section is clearly laid out with copy-link functionality still working",
+        "Admin dashboard matches the new global design system"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AdminDashboard.tsx",
+          "operation": "modify",
+          "description": "Redesign AdminDashboard.tsx with a modern dashboard aesthetic: display RSVP statistics as styled stat cards with icons or accent colors (total, attending, not attending), redesign the guest list as a clean table or card grid with styled status badges (attending/not-attending), and polish the invite code management section with clear layout and working copy-link functionality. Apply the new design system consistently (colors, typography, shadows, spacing)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Redesign the GuestRSVP.tsx form component with a premium invitation-style card layout, decorative header, smooth input styling, prominent CTA button, and animated confirmation state",
+      "acceptanceCriteria": [
+        "RSVP form is displayed inside a styled card with a decorative or gradient header area",
+        "Input fields and radio/select controls are cleanly styled to match the new design system",
+        "Submit button uses the new gradient/glow button style",
+        "Post-submission confirmation message is visually distinct and celebratory"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GuestRSVP.tsx",
+          "operation": "modify",
+          "description": "Redesign GuestRSVP.tsx with a premium invitation-style card layout: add a decorative or gradient header area to the form card, style input fields and radio/select controls to match the new design system (smooth borders, focus states, spacing), apply the new gradient/glow button style to the submit button, and create a visually distinct, celebratory confirmation message with animations (e.g., confetti burst, fade-in) that appears after successful RSVP submission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Wire generated hero background and decorative banner images into the frontend as static assets for use in the landing page hero section and section headers",
+      "acceptanceCriteria": [
+        "Hero section renders the generated hero background image",
+        "Decorative accent graphic is used in at least one section (e.g., RSVP card header or event details section)",
+        "Images are served as static assets from frontend/public/assets/generated"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the generated hero background image (frontend/public/assets/generated/hero-bg.dim_1920x1080.png) into the hero section as a background using CSS background-image or an img element with appropriate sizing and positioning. Also integrate the decorative banner accent image (frontend/public/assets/generated/party-banner-accent.dim_1200x200.png) as a section divider or header decoration in the event details or RSVP card section. Ensure images are referenced correctly from the static assets directory."
+        }
+      ]
+    }
+  ]
+}

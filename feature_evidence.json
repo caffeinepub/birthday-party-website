@@ -1,0 +1,126 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-redesign-the-landing-page-landingpage-tsx-with-a-significantly-more-polished-modern-and-visually-impressive-layout-retain-all-event-details-saturday-march-7th-6-30-pm-9-30-pm-minigames-fun-games-food-and-the-rsvp-form-but-elevate-the-visual-presentation-use-a-full-screen-hero-section-with-a-rich-background-treatment-gradient-confetti-particles-or-layered-decorative-elements-large-bold-typography-animated-or-eye-catching-section-transitions-and-a-clear-visual-hierarchy-the-title-tanay-trivedi-s-birthday-party-must-be-prominent-in-the-hero",
+      "featureTitle": "Redesign the landing page (LandingPage.tsx) with a significantly more polished, modern, and visually impressive layout. Retain all event details (Saturday March 7th, 6:30 PM – 9:30 PM, minigames, fun games, food) and the RSVP form, but elevate the visual presentation: use a full-screen hero section with a rich background treatment (gradient, confetti particles, or layered decorative elements), large bold typography, animated or eye-catching section transitions, and a clear visual hierarchy. The title 'Tanay Trivedi's Birthday Party' must be prominent in the hero.",
+      "files": [
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-overhaul-the-global-design-system-index-css-tailwind-config-js-with-a-fresh-upscale-party-aesthetic-introduce-a-rich-color-palette-e-g-deep-midnight-navy-or-black-as-a-base-paired-with-vibrant-gold-electric-coral-and-bright-accents-premium-custom-fonts-e-g-a-display-font-for-headings-a-clean-sans-serif-for-body-glowing-or-gradient-button-styles-subtle-animations-floating-confetti-shimmer-effects-pulse-on-ctas-and-polished-card-container-styles-with-smooth-shadows-and-rounded-corners-apply-the-theme-consistently-across-all-pages",
+      "featureTitle": "Overhaul the global design system (index.css, tailwind.config.js) with a fresh, upscale party aesthetic. Introduce a rich color palette (e.g., deep midnight navy or black as a base, paired with vibrant gold, electric coral, and bright accents), premium custom fonts (e.g., a display font for headings, a clean sans-serif for body), glowing or gradient button styles, subtle animations (floating confetti, shimmer effects, pulse on CTAs), and polished card/container styles with smooth shadows and rounded corners. Apply the theme consistently across all pages.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-redesign-the-layout-tsx-header-and-footer-to-match-the-elevated-aesthetic-the-header-should-feel-like-an-event-invitation-header-possibly-with-a-subtle-animated-background-a-refined-logo-title-treatment-for-tanay-trivedi-s-birthday-party-and-a-clean-navigation-bar-the-footer-should-be-styled-to-complement-the-overall-theme",
+      "featureTitle": "Redesign the Layout.tsx header and footer to match the elevated aesthetic. The header should feel like an event invitation header — possibly with a subtle animated background, a refined logo/title treatment for 'Tanay Trivedi's Birthday Party', and a clean navigation bar. The footer should be styled to complement the overall theme.",
+      "files": [
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-redesign-the-admindashboard-tsx-with-a-modern-dashboard-aesthetic-use-styled-stat-cards-for-rsvp-counts-total-attending-not-attending-a-clean-table-or-card-list-for-the-guest-list-with-clear-status-badges-and-polished-invite-code-management-ui-the-admin-panel-should-feel-professional-and-visually-consistent-with-the-new-theme",
+      "featureTitle": "Redesign the AdminDashboard.tsx with a modern dashboard aesthetic. Use styled stat cards for RSVP counts (total, attending, not attending), a clean table or card list for the guest list with clear status badges, and polished invite code management UI. The admin panel should feel professional and visually consistent with the new theme.",
+      "files": [
+        "frontend/src/components/AdminDashboard.tsx"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-redesign-the-guestrsvp-tsx-form-component-with-a-premium-invitation-style-card-layout-the-form-should-feel-welcoming-and-festive-use-a-styled-card-with-a-decorative-header-smooth-input-field-styling-a-prominent-cta-button-with-the-new-button-styles-and-an-animated-or-visually-delightful-confirmation-state-after-successful-rsvp-submission",
+      "featureTitle": "Redesign the GuestRSVP.tsx form component with a premium invitation-style card layout. The form should feel welcoming and festive — use a styled card with a decorative header, smooth input field styling, a prominent CTA button with the new button styles, and an animated or visually delightful confirmation state after successful RSVP submission.",
+      "files": [
+        "frontend/src/components/GuestRSVP.tsx"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-and-use-a-hero-background-image-for-the-landing-page-a-festive-modern-birthday-party-scene-with-confetti-balloons-and-celebratory-elements-on-a-dark-or-richly-colored-background-also-generate-a-decorative-banner-accent-graphic-for-use-in-section-headers-or-the-rsvp-card",
+      "featureTitle": "Generate and use a hero background image for the landing page — a festive, modern birthday party scene with confetti, balloons, and celebratory elements on a dark or richly colored background. Also generate a decorative banner/accent graphic for use in section headers or the RSVP card.",
+      "files": [
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "invite-links@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

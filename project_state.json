@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Birthday party website for Tanay Trivedi's Birthday Party on March 7th (Saturday) 6:30 PM – 9:30 PM. Features a signup/RSVP sheet, event details highlighting minigames, fun games, and food. User requested a full rebuild with a more polished, modern, and visually impressive design.",
+  "architectural_notes": [
+    "Static or simple backend needed to store RSVP submissions and display them to the host"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Festive modern birthday party hero background with confetti, colorful balloons, streamers, and sparkles on a deep dark navy/midnight background with vibrant gold and coral accents (hero-bg.dim_1920x1080.png)\n- Decorative horizontal banner accent with colorful confetti dots, stars, and celebratory flourishes on a transparent background for use as a section divider (party-banner-accent.dim_1200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-birthday-party-landing-page-that-prominently-displays-the-event-details-date-saturday-march-7th-start-time-6-30-pm-end-time-9-30-pm-the-page-must-highlight-that-the-party-will-feature-minigames-fun-games-and-food",
+      "title": "Create a birthday party landing page that prominently displays the event details: date Saturday March 7th, start time 6:30 PM, end time 9:30 PM. The page must highlight that the party will feature minigames, fun games, and food.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-guest-rsvp-sign-up-form-on-the-backend-that-stores-each-guest-s-name-and-attendance-status-the-form-should-collect-at-minimum-the-guest-s-name-and-a-confirmation-that-they-are-attending",
+      "title": "Implement a guest RSVP sign-up form on the backend that stores each guest's name and attendance status. The form should collect at minimum the guest's name and a confirmation that they are attending.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-admin-guest-list-view-that-displays-all-signed-up-guests-showing-who-has-registered-and-who-is-confirmed-as-coming",
+      "title": "Implement an admin/guest list view that displays all signed-up guests, showing who has registered and who is confirmed as coming.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-festive-celebratory-visual-theme-across-the-entire-site-bright-and-fun-birthday-party-aesthetic-with-bold-typography-colorful-accents-e-g-gold-coral-confetti-inspired-palette-and-a-party-themed-layout-enforce-this-theme-consistently-on-all-pages",
+      "title": "Apply a festive, celebratory visual theme across the entire site — bright and fun birthday party aesthetic with bold typography, colorful accents (e.g., gold, coral, confetti-inspired palette), and a party-themed layout. Enforce this theme consistently on all pages.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-visible-site-headings-page-titles-and-branding-text-that-currently-display-a-generic-birthday-party-title-to-instead-display-tanay-trivedi-s-birthday-party-this-includes-the-main-hero-heading-on-the-landing-page-the-browser-tab-title-in-index-html-the-header-logo-area-in-the-layout-component-and-any-other-location-where-the-party-name-appears",
+      "title": "Update all visible site headings, page titles, and branding text that currently display a generic birthday party title to instead display 'Tanay Trivedi's Birthday Party'. This includes the main hero heading on the landing page, the browser tab title in index.html, the header/logo area in the Layout component, and any other location where the party name appears.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-landing-page-landingpage-tsx-with-a-significantly-more-polished-modern-and-visually-impressive-layout-retain-all-event-details-saturday-march-7th-6-30-pm-9-30-pm-minigames-fun-games-food-and-the-rsvp-form-but-elevate-the-visual-presentation-use-a-full-screen-hero-section-with-a-rich-background-treatment-gradient-confetti-particles-or-layered-decorative-elements-large-bold-typography-animated-or-eye-catching-section-transitions-and-a-clear-visual-hierarchy-the-title-tanay-trivedi-s-birthday-party-must-be-prominent-in-the-hero",
+      "title": "Redesign the landing page (LandingPage.tsx) with a significantly more polished, modern, and visually impressive layout. Retain all event details (Saturday March 7th, 6:30 PM – 9:30 PM, minigames, fun games, food) and the RSVP form, but elevate the visual presentation: use a full-screen hero section with a rich background treatment (gradient, confetti particles, or layered decorative elements), large bold typography, animated or eye-catching section transitions, and a clear visual hierarchy. The title 'Tanay Trivedi's Birthday Party' must be prominent in the hero.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-overhaul-the-global-design-system-index-css-tailwind-config-js-with-a-fresh-upscale-party-aesthetic-introduce-a-rich-color-palette-e-g-deep-midnight-navy-or-black-as-a-base-paired-with-vibrant-gold-electric-coral-and-bright-accents-premium-custom-fonts-e-g-a-display-font-for-headings-a-clean-sans-serif-for-body-glowing-or-gradient-button-styles-subtle-animations-floating-confetti-shimmer-effects-pulse-on-ctas-and-polished-card-container-styles-with-smooth-shadows-and-rounded-corners-apply-the-theme-consistently-across-all-pages",
+      "title": "Overhaul the global design system (index.css, tailwind.config.js) with a fresh, upscale party aesthetic. Introduce a rich color palette (e.g., deep midnight navy or black as a base, paired with vibrant gold, electric coral, and bright accents), premium custom fonts (e.g., a display font for headings, a clean sans-serif for body), glowing or gradient button styles, subtle animations (floating confetti, shimmer effects, pulse on CTAs), and polished card/container styles with smooth shadows and rounded corners. Apply the theme consistently across all pages.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-layout-tsx-header-and-footer-to-match-the-elevated-aesthetic-the-header-should-feel-like-an-event-invitation-header-possibly-with-a-subtle-animated-background-a-refined-logo-title-treatment-for-tanay-trivedi-s-birthday-party-and-a-clean-navigation-bar-the-footer-should-be-styled-to-complement-the-overall-theme",
+      "title": "Redesign the Layout.tsx header and footer to match the elevated aesthetic. The header should feel like an event invitation header — possibly with a subtle animated background, a refined logo/title treatment for 'Tanay Trivedi's Birthday Party', and a clean navigation bar. The footer should be styled to complement the overall theme.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-admindashboard-tsx-with-a-modern-dashboard-aesthetic-use-styled-stat-cards-for-rsvp-counts-total-attending-not-attending-a-clean-table-or-card-list-for-the-guest-list-with-clear-status-badges-and-polished-invite-code-management-ui-the-admin-panel-should-feel-professional-and-visually-consistent-with-the-new-theme",
+      "title": "Redesign the AdminDashboard.tsx with a modern dashboard aesthetic. Use styled stat cards for RSVP counts (total, attending, not attending), a clean table or card list for the guest list with clear status badges, and polished invite code management UI. The admin panel should feel professional and visually consistent with the new theme.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-guestrsvp-tsx-form-component-with-a-premium-invitation-style-card-layout-the-form-should-feel-welcoming-and-festive-use-a-styled-card-with-a-decorative-header-smooth-input-field-styling-a-prominent-cta-button-with-the-new-button-styles-and-an-animated-or-visually-delightful-confirmation-state-after-successful-rsvp-submission",
+      "title": "Redesign the GuestRSVP.tsx form component with a premium invitation-style card layout. The form should feel welcoming and festive — use a styled card with a decorative header, smooth input field styling, a prominent CTA button with the new button styles, and an animated or visually delightful confirmation state after successful RSVP submission.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-use-a-hero-background-image-for-the-landing-page-a-festive-modern-birthday-party-scene-with-confetti-balloons-and-celebratory-elements-on-a-dark-or-richly-colored-background-also-generate-a-decorative-banner-accent-graphic-for-use-in-section-headers-or-the-rsvp-card",
+      "title": "Generate and use a hero background image for the landing page — a festive, modern birthday party scene with confetti, balloons, and celebratory elements on a dark or richly colored background. Also generate a decorative banner/accent graphic for use in section headers or the RSVP card.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Birthday party landing page with event details (date: March 7th Saturday 6:30 PM – 9:30 PM, minigames, fun games, food)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "RSVP / sign-up sheet where guests can register attendance",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Admin view to see who has signed up and who is coming",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Full rebuild with a more polished, modern, and visually impressive birthday party design — same features but leveled-up aesthetic",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Birthday Party Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
